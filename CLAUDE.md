@@ -1,7 +1,7 @@
 # CLAUDE.md — turma-3d
 
 - Baixou o kit? Trabalhe na sua cópia, com o seu próprio git. Não é preciso publicar nada para fazer um episódio.
-- Só para quem mantém `inematds/turma-3d`: autor dos commits `inematds`, publicar = git push.
+- Só para quem mantém `linnoff88-dev/turma-3d`: autor dos commits `linnoff88-dev`, publicar = git push.
 - **motor/ não conhece história nenhuma.** Tudo que é do episódio mora em `episodios/<nome>/` (`roteiro.json` = falas, `episodio.js` = tomadas). `bash testes/rodar.sh <ep>` confere.
 - Tudo é conta pura de `t`: nada de `Math.random()`, relógio ou estado acumulado entre quadros (use `sorte(n)` de `motor/oficina.js`).
 - Tomada presa à fala, nunca a segundo fixo: `'04:açúcar'`, `'06@0.5'`. Assim a voz nova não desmonta o corte.

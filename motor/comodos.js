@@ -38,7 +38,7 @@ function planta(g, p) { const v = grupo(g, p); malha(cil(0.11, 0.2, 24, 0.08), c
 
 // ---------------- objetos soltos que passam de mão em mão
 export function caneca(cor = '#ff8a7a') { const g = grupo(); malha(cil(0.06, 0.13, 32, 0.055), massa(cor, { aspero: 0.45 }), { em: g, p: [0, 0.065, 0] }); malha(anel(0.035, 0.012), massa(cor, { aspero: 0.45 }), { em: g, p: [0.065, 0.07, 0], r: [0, 0, 0] }); malha(cil(0.052, 0.005, 32), corMat('#6b3e26'), { em: g, p: [0, 0.122, 0], sombra: false }); return g; }
-export function bilhete(cor = '#FACC15') {
+export function bilhete(cor = '#6C67BD') {
   const t = quadroTex(256, 256, (x, W, H) => { x.fillStyle = cor; x.fillRect(0, 0, W, H); x.strokeStyle = 'rgba(30,30,40,.75)'; x.lineWidth = 10; x.lineCap = 'round'; for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(40, 70 + i * 55); x.lineTo(W - 40 - i * 35, 70 + i * 55); x.stroke(); } });
   const g = grupo(); malha(new THREE.BoxGeometry(0.14, 0.004, 0.14), [corMat(cor), corMat(cor), massa('bil' + cor, { mapa: t }), corMat(cor), corMat(cor), corMat(cor)], { em: g, p: [0, 0.003, 0] }); return g;
 }

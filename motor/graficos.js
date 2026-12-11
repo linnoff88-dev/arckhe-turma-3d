@@ -3,7 +3,7 @@
 // faixa da direita (x > 960, y 900–1560) também. A legenda mora entre y 1180 e 1420.
 import { mola, limita, suave, passa } from './oficina.js';
 export const SEGURO = { topo: 170, base: 1560, direita: 960, legenda: [1180, 1420] };
-const AMARELO = '#FACC15', TINTA = '#1a1206';
+const AMARELO = '#6C67BD', TINTA = '#0a0a14';
 
 export class Graficos {
   constructor(L = 1080, A = 1920) { this.c = document.createElement('canvas'); this.c.width = L; this.c.height = A; this.x = this.c.getContext('2d'); this.L = L; this.A = A; this.caixas = []; }

@@ -66,6 +66,6 @@ export default {
     { em: '09', onde: 'cozinha', luz: 'manha', camera: { p: [13.8, 1.55, 2.6], a: [13.78, 0.72, -0.6], fov: 50 }, mov: 'recua',
       elenco: { lia: { marca: 'mesa', acoes: [[0, 'bebe', 'feliz'], [1.2, 'seguraUm', 'radiante', [-0.8, 0]]] }, teo: { marca: 'mesa_lado', r: 1.05, acoes: [[0, 'seguraUm', 'feliz', [0.3, 0]], [0.8, 'bebe', 'feliz']] } },
       objetos: { caneca: 'mao:lia', caneca2: 'mao:teo' },
-      final: { em: '09:Faça', linha1: 'Que hábito seu faria falta pra alguém?', linha2: 'Faça a sua história grátis no inema.club' } },
+      final: { em: '09:Faça', linha1: 'Que hábito seu faria falta pra alguém?', linha2: 'Faça a sua história grátis no arckhe' } },
   ],
 };

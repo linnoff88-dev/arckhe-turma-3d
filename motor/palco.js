@@ -51,7 +51,7 @@ export async function abrirPalco(EP) {
   // ---- legendas: 1 a 4 palavras, quebra em pontuação; palavras de "destaque" do roteiro ficam amarelas
   const legendas = []; R.falas.forEach(rf => { const a = F[rf.id.slice(0, 2)], d = (rf.destaque || []).map(limpa); let g = [];
     const fecha = (fim) => { if (g.length) legendas.push({ ini: g[0][1] - 0.04, fim, partes: g.map(w => ({ txt: w[0].replace(/[.,:;!?]+$/, ''), ini: w[1], cor: d.includes(limpa(w[0])) })) }); g = []; };
-    // "inema ponto club" é como a voz fala; na tela vira "inema.club"
+    // "arckhe ponto club" é como a voz fala; na tela vira "arckhe"
     const P = []; a.palavras.forEach((w, i) => { const ant = P[P.length - 1], prox = a.palavras[i + 1]; if (limpa(w[0]) === 'ponto' && ant && prox) { ant[0] = ant[0] + '.'; ant[2] = w[2]; ant.junta = true; } else if (ant?.junta) { ant[0] += w[0]; ant[2] = w[2]; ant.junta = false; } else P.push([...w]); });
     P.forEach((w, i) => { g.push(w); const n = g.reduce((s, x) => s + x[0].length + 1, 0), prox = P[i + 1]; const liga = w[0].length <= 2 && !/[.,:;!?]$/.test(w[0]); if (!prox || /[.,:;!?]$/.test(w[0]) || (!liga && (g.length >= 3 || n > 13)) || g.length >= 4) fecha(prox ? Math.min(prox[1] - 0.04, w[2] + 0.7) : Math.min(w[2] + 0.6, a.fim - 0.05)); }); });
 
@@ -83,7 +83,7 @@ export async function abrirPalco(EP) {
     // por cima
     gr.limpa();
     if (o.selo) gr.selo(o.selo, (t - o.seloIni) / 0.5);
-    if (o.balao) { const b = o.balao, e = tem(b.em ?? 0, o.ini), ate = b.ate ? tem(b.ate, o.ini) : o.fim; if (t >= e && t < ate) { const dig = b.digita && t < e + b.digita; const f = elenco[b.de]?.ficha || {}; gr.balao(f.nome || b.de, f.corNome || '#FACC15', b.txt, (t - e) / 0.4, { digitando: dig, t, y: b.y, desenho: b.desenho, lido: b.lido, rabo: b.rabo }); } }
+    if (o.balao) { const b = o.balao, e = tem(b.em ?? 0, o.ini), ate = b.ate ? tem(b.ate, o.ini) : o.fim; if (t >= e && t < ate) { const dig = b.digita && t < e + b.digita; const f = elenco[b.de]?.ficha || {}; gr.balao(f.nome || b.de, f.corNome || '#6C67BD', b.txt, (t - e) / 0.4, { digitando: dig, t, y: b.y, desenho: b.desenho, lido: b.lido, rabo: b.rabo }); } }
     [].concat(o.emote || []).forEach(m => { const e = tem(m.em ?? 0, o.ini), ate = m.ate ? tem(m.ate, o.ini) : o.fim; if (t < e || t >= ate) return; const [px, py] = tela2d(cabeca(elenco[m.quem]).add(V(0, 0.32, 0))); gr.emote(m.tipo, px, py, (t - e) / 0.4, t); });
     const fe = o.final ? tem(o.final.em ?? 0, o.ini) : Infinity;
     if (!o.semLegenda && t < fe) gr.legenda(legendas, t);

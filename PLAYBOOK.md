@@ -56,7 +56,7 @@ vendor/three/    three.js (MIT)
 
 ### Passo 1 — Preparar a máquina · 🧠 você
 ```bash
-git clone https://github.com/inematds/turma-3d && cd turma-3d
+git clone https://github.com/linnoff88-dev/arckhe-turma-3d && cd turma-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 bash testes/rodar.sh modelo        # esperado: 4/4

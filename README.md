@@ -1,10 +1,10 @@
 # turma-3d
 
-![turma-3d: sua turma de bonecos 3D, um episódio por ideia](guia/assets/banner.jpg)
+![turma-3d: sua turma de bonecos 3D, um episódio por ideia](capa/capa.png)
 
 **Você tem uma ideia de história de 30 segundos. A IA escreve, você aprova, e sai um curta 3D vertical com a mesma turma de bonecos de sempre.** Sem gerador de vídeo pago: o filme é montado por código, então o Teo do episódio 1 é o mesmo Teo do episódio 20.
 
-[English](README.en.md) · [Español](README.es.md) · [Guia](https://inematds.github.io/turma-3d/guia/) · [O prompt](PROMPT.md) · [Construir do zero (playbook)](PLAYBOOK.md)
+[English](README.en.md) · [Español](README.es.md) · [Guia](https://linnoff88-dev.github.io/arckhe-turma-3d/guia/) · [O prompt](PROMPT.md) · [Construir do zero (playbook)](PLAYBOOK.md)
 
 🎬 Vídeo: https://www.youtube.com/watch?v=GVj5gOTvprQ · episódio de exemplo em [`guia/assets/exemplo.mp4`](guia/assets/exemplo.mp4)
 
@@ -21,7 +21,7 @@ O kit traz dois episódios: **exemplo** (O café da manhã, cerca de 33 s, voz n
 O prompt completo, com a estrutura da história, o visual, os portões de aprovação e o jeito de ajustar a voz, está em **[PROMPT.md](PROMPT.md)**. A versão curta:
 
 ```
-Leia o repositório https://github.com/inematds/turma-3d (README.md, PROMPT.md, PLAYBOOK.md e CLAUDE.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-turma-3d (README.md, PROMPT.md, PLAYBOOK.md e CLAUDE.md).
 Quero um episódio novo com a turma de bonecos. HISTÓRIA: <uma frase com um hábito que muda num dia>.
 Antes de mexer em qualquer coisa: confira se o meu computador tem o que precisa e me mostre só as falas
 e a lista de tomadas. Voz e render só depois do meu "aprovado". Me mostre a folha de quadros antes do render.
@@ -34,7 +34,7 @@ e a lista de tomadas. Voz e render só depois do meu "aprovado". Me mostre a fol
 **Testado em:** Linux (Ubuntu, ARM64) com Node 24, Python 3.12, FFmpeg 6.1, Playwright e placa NVIDIA. Windows e macOS não foram testados.
 
 ```bash
-git clone https://github.com/inematds/turma-3d && cd turma-3d
+git clone https://github.com/linnoff88-dev/arckhe-turma-3d && cd turma-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/novo.mjs meu-episodio "Meu título"

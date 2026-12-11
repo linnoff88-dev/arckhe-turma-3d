@@ -1,10 +1,10 @@
 # turma-3d
 
-![turma-3d: your 3D puppet crew, one episode per idea](guia/assets/banner-en.jpg)
+![turma-3d: your 3D puppet crew, one episode per idea](capa/capa.png)
 
 **You have an idea for a 30-second story. The AI writes it, you approve it, and out comes a vertical 3D short with the same crew of puppets as always.** No paid video generator: the film is assembled by code, so the Teo from episode 1 is the same Teo from episode 20.
 
-[English](README.en.md) · [Español](README.es.md) · [Guide](https://inematds.github.io/turma-3d/guia/en/) · [The prompt](PROMPT.md) (in Portuguese) · [Build from scratch (playbook)](PLAYBOOK.md) (in Portuguese)
+[English](README.en.md) · [Español](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-turma-3d/guia/en/) · [The prompt](PROMPT.md) (in Portuguese) · [Build from scratch (playbook)](PLAYBOOK.md) (in Portuguese)
 
 🎬 Video: https://www.youtube.com/watch?v=GVj5gOTvprQ · sample episode at [`guia/assets/exemplo.mp4`](guia/assets/exemplo.mp4)
 
@@ -21,7 +21,7 @@ The kit ships with two episodes: **exemplo** (The Morning Coffee, about 33 s, na
 The full prompt, with the story structure, the look, the approval gates, and how to adjust the voice, is in **[PROMPT.md](PROMPT.md)** (in Portuguese). The short version:
 
 ```
-Leia o repositório https://github.com/inematds/turma-3d (README.md, PROMPT.md, PLAYBOOK.md e CLAUDE.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-turma-3d (README.md, PROMPT.md, PLAYBOOK.md e CLAUDE.md).
 Quero um episódio novo com a turma de bonecos. HISTÓRIA: <uma frase com um hábito que muda num dia>.
 Antes de mexer em qualquer coisa: confira se o meu computador tem o que precisa e me mostre só as falas
 e a lista de tomadas. Voz e render só depois do meu "aprovado". Me mostre a folha de quadros antes do render.
@@ -34,7 +34,7 @@ e a lista de tomadas. Voz e render só depois do meu "aprovado". Me mostre a fol
 **Tested on:** Linux (Ubuntu, ARM64) with Node 24, Python 3.12, FFmpeg 6.1, Playwright, and an NVIDIA card. Windows and macOS were not tested.
 
 ```bash
-git clone https://github.com/inematds/turma-3d && cd turma-3d
+git clone https://github.com/linnoff88-dev/arckhe-turma-3d && cd turma-3d
 sudo apt install python3-numpy ffmpeg
 npm install -g playwright && npx playwright install --with-deps chromium
 node ferramentas/novo.mjs meu-episodio "Meu título"
