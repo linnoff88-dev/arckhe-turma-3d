@@ -1,9 +1,8 @@
-saida/
+﻿saida/
 episodios/*/voz/
 episodios/*/.obra/
 episodios/*/mistura.wav
 node_modules/
 longrun/
 episodios/*/narracao.wav
-capa/
 guia/assets/*.log
